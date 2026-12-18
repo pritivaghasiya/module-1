@@ -1,0 +1,20 @@
+GitHub is an online platform used by developers to store, manage, and
+share their code. It is based on Git, a version control system that
+helps people track changes in files and work together on projects.
+
+GitHub makes it easier for developers to collaborate. More than one
+person can contribute to a project, review changes, report issues, and
+suggest improvements. It also keeps a history of changes, so users can
+understand how a project has developed over time.
+
+A project stored on GitHub is commonly called a repository, or repo.
+Repositories can contain source code, documents, images, and other
+project files. Users can create repositories, upload files, and manage
+their projects.
+
+Some important GitHub features include: - Repositories: Store project
+files in one place. - Commits: Save a record of changes. - Branches:
+Work on different versions of a project. - Pull requests: Suggest and
+review changes before adding them to a project. - Issues: Report bugs
+and track tasks. - GitHub Pages: Publish simple websites from a
+repository.
